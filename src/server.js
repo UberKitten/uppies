@@ -74,6 +74,14 @@ export async function buildServer({ logger = true } = {}) {
     serve: true,
   });
 
+  // Register only the files in public, not a wildcard over share URLs.
+  app.register(fastifyStatic, {
+    root: path.join(FRONTEND_DIR, 'public'),
+    wildcard: false,
+    index: false,
+    decorateReply: false,
+  });
+
   app.get('/', async (_req, reply) => {
     reply.code(404).type('text/plain').send('Not found.\n');
   });

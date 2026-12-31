@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="Uppies">
+  <title>Uppies</title>
+  <defs>
+    <clipPath id="__tile_clip"><rect width="512" height="512" rx="112"/></clipPath>
+    
+    <linearGradient id="bg" x1="0" y1="0" x2="0.85" y2="1">
+      <stop offset="0%" stop-color="#f07830"/>
+      <stop offset="55%" stop-color="#dc5d1e"/>
+      <stop offset="100%" stop-color="#b84212"/>
+    </linearGradient>
+    <radialGradient id="topSheen" cx="0.3" cy="0.2" r="0.6">
+      <stop offset="0%" stop-color="#ffd19e" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#ffd19e" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <g clip-path="url(#__tile_clip)">
+    
+    <rect width="512" height="512" fill="url(#bg)"/>
+    <circle cx="170" cy="120" r="240" fill="url(#topSheen)"/>
+    
+    <!-- subtle warm depth shadow behind glyphs -->
+    <g transform="translate(0 8)" opacity="0.20" stroke="#4a1604" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M 118 292 V 352 Q 118 394 160 394 H 352 Q 394 394 394 352 V 292" stroke-width="38"/>
+      <line x1="256" y1="304" x2="256" y2="124" stroke-width="38"/>
+      <path d="M 172 204 L 256 118 L 340 204" stroke-width="38"/>
+    </g>
+    <!-- crisp bone-cream receiving tray + rising upload arrow -->
+    <g stroke="#fdf8f2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M 118 292 V 352 Q 118 394 160 394 H 352 Q 394 394 394 352 V 292" stroke-width="38"/>
+      <line x1="256" y1="304" x2="256" y2="124" stroke-width="38"/>
+      <path d="M 172 204 L 256 118 L 340 204" stroke-width="38"/>
+    </g>
+  </g>
+  <rect x="3" y="3" width="506" height="506" rx="109" fill="none" stroke="rgba(255,244,230,0.22)" stroke-width="6"/>
+</svg>

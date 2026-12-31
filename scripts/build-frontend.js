@@ -23,5 +23,6 @@ await esbuild.build({
 
 fs.copyFileSync(path.join(frontendDir, 'styles.css'), path.join(outDir, 'styles.css'));
 fs.copyFileSync(path.join(frontendDir, 'index.html'), path.join(outDir, 'index.html'));
+fs.cpSync(path.join(frontendDir, 'public'), path.join(outDir, 'public'), { recursive: true });
 
 console.log('frontend built to', outDir);
